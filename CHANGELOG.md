@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.2-rc.1] - 2026-12-15
+
+### 安全
+
+- 将 `serde_json` 更新至 `1.0.157`，解决 RUSTSEC-2026-0649、RUSTSEC-2026-0650 和 RUSTSEC-2026-0659。 [#21](https://github.com/davisye/aigate-cli/pull/21)
+
 ## [0.1.1] - 2026-11-25
 
 首个正式版本。
